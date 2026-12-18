@@ -1,0 +1,12 @@
+{
+  "amplada": 10,
+  "alcada": 8,
+  "parets": [
+    {"x1": 4, "y1": 0, "x2": 4, "y2": 5, "material": "mao"},
+    {"x1": 7, "y1": 2, "x2": 7, "y2": 7, "material": "formigo"},
+    {"x1": 0, "y1": 4, "x2": 3, "y2": 4, "material": "pladur"}
+  ],
+  "punts_acces": [
+    {"nom": "Router1", "x": 1, "y": 1, "potencia_tx": 20}
+  ]
+}
